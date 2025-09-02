@@ -1,0 +1,11 @@
+# Descomprime el archivo
+unzip factura-extractor.zip
+cd factura-extractor
+
+# Inicializa Git y sube el proyecto
+git init
+git add .
+git commit -m "Primer commit"
+git branch -M main
+git remote add origin https://github.com/TU_USUARIO/factura-extractor.git
+git push -u origin main
