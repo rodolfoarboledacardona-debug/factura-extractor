@@ -7,5 +7,5 @@ git init
 git add .
 git commit -m "Primer commit"
 git branch -M main
-git remote add origin https://github.com/TU_USUARIO/factura-extractor.git
+git remote add origin https://github.com/rodolfoarboledacardona-debug/factura-extractor.git
 git push -u origin main
